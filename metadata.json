@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic 3D Cycling Simulator",
+  "description": "A 3D cinematic cycling game built with Three.js featuring keyboard pedaling simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
