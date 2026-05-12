@@ -569,26 +569,11 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Keyboard Hint */}
-      <div className="absolute inset-0 pointer-events-none flex flex-col items-center justify-center z-10 pt-48 opacity-60">
-        <div className="bg-black/60 backdrop-blur-xl px-8 py-4 rounded-full border border-white/20 flex flex-col items-center gap-2">
-          <div className="flex gap-2 items-center">
-            <div className="px-2 py-1 bg-white text-black rounded font-mono font-bold text-xs uppercase">SPACE</div>
-            <span className="text-sm font-medium uppercase tracking-widest text-white">to Pedal</span>
-          </div>
-          <div className="flex gap-4 items-center">
-            <div className="flex gap-1">
-              <div className="px-2 py-1 border border-white/40 text-white rounded font-mono font-bold text-xs">A</div>
-              <div className="px-2 py-1 border border-white/40 text-white rounded font-mono font-bold text-xs flex items-center">D</div>
-            </div>
-            <span className="text-[10px] font-medium uppercase tracking-widest text-neutral-400">Steer</span>
-          </div>
-        </div>
-        
-        {/* WEBSERIAL BUTTON */}
+      {/* WEBSERIAL BUTTON */}
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-20">
         <button 
           onClick={connectSerial}
-          className="mt-6 pointer-events-auto px-6 py-3 bg-sky-600/80 hover:bg-sky-500 backdrop-blur-md border border-white/20 text-white rounded-full font-bold tracking-widest text-xs uppercase transition-colors"
+          className="pointer-events-auto px-6 py-3 bg-sky-600/80 hover:bg-sky-500 backdrop-blur-md border border-white/20 text-white rounded-full font-bold tracking-widest text-xs uppercase transition-colors"
         >
           {serialConnected ? "Bike Connected" : "Connect Bike (WebSerial)"}
         </button>
